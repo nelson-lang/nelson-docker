@@ -34,8 +34,8 @@ docker rmi $(docker images -q) -f
 docker system prune -a
 
 
-export NELSON_VERSION=1.17.0
-export NELSON_VERSION_TAG=6016
+export NELSON_VERSION=2.0.0
+export NELSON_VERSION_TAG=6409
 
 docker build --build-arg NELSON_VERSION=$NELSON_VERSION --build-arg NELSON_VERSION_TAG=$NELSON_VERSION_TAG -t nelsonsoftware/nelson:latest -t nelsonsoftware/nelson:v$NELSON_VERSION .
 
@@ -44,4 +44,3 @@ docker push  nelsonsoftware/nelson:latest
 
 
 ```
-s
